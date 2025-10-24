@@ -47,4 +47,4 @@ def read_root():
     return {"message": "MES Copilot API is running"}
 
 
-unused_var = 10
+logger.debug("main endpoint")
